@@ -1,0 +1,6 @@
+@MinimalToConnectToSQLServer_HostAddress = http://localhost:5136
+
+GET {{MinimalToConnectToSQLServer_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
